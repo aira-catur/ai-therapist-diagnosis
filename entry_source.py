@@ -26,6 +26,10 @@ CANDIDATES = [
     # Revision 3
     ("Diagnosis: you're not emotionally unavailable — you're emotionally in airplane mode: technically on, deliberately unreachable, and draining at 3% a day.", 10, 9, 9, 10),
     ("Diagnosis: your trauma response isn't fight or flight, it's opening 14 delivery apps and ordering for a family you don't have.", 9, 9, 8, 9),
+    # Revision 3 (fixer additions)
+    ("Diagnosis: you're not healing, you're just better at narrating the wound — you've given your red flags a podcast.", 10, 10, 9, 10),
+    ("Diagnosis: your attachment style is 'read receipt off, feelings on' — you ghost everyone, then cry when the room echoes.", 9, 9, 9, 9),
+    ("Diagnosis: you call it self-care, but it's just avoidance with better branding and a scented candle.", 9, 9, 8, 9),
 ]
 
 
